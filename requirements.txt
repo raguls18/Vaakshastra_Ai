@@ -1,0 +1,2 @@
+# No external backend dependencies required for this project.
+# The server runs on Python's built-in http.server
